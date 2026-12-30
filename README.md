@@ -81,8 +81,6 @@ The program automatically creates and manages two text files in the same directo
 ```text
 .
 ├── vehicle.c        # Main source code
-├── users_db.txt     # Auto-generated user authentication database
-├── vehicle_db.txt   # Auto-generated vehicle records database
 └── README.md        # Project documentation
 ```
 
